@@ -24,7 +24,6 @@ class SplashActivity : AppCompatActivity() {
         appName.startAnimation(fadeIn)
         tagline.startAnimation(fadeIn)
 
-        // Delay 2.5 seconds then open LoginActivity
         Handler(Looper.getMainLooper()).postDelayed({
             startActivity(Intent(this, LoginActivity::class.java))
             finish()
